@@ -1,0 +1,261 @@
+/* ===================================
+   Midnight Crimson Theme
+   System-Wide Steam Deck Theme
+   =================================== */
+
+/* Root color variables */
+:root {
+  --custom-bg-primary: #1a1a2e;
+  --custom-bg-secondary: #16213e;
+  --custom-accent: #0f3460;
+  --custom-highlight: #e94560;
+  --custom-text: #ffffff;
+  --custom-text-secondary: #b8b8b8;
+}
+
+/* ===================================
+   GLOBAL BACKGROUNDS
+   =================================== */
+
+body,
+.appdetailssections_LeftCol_1I5-g,
+.appdetailssections_RightCol_20dsg,
+.libraryhome_UpdatesContainer_17KBI {
+  background: var(--custom-bg-primary) !important;
+}
+
+/* ===================================
+   LIBRARY VIEW
+   =================================== */
+
+/* Game tiles/cards */
+.appportrait_Container_1vOgs,
+.appportrait_LibraryImage_3p7Lh {
+  background: var(--custom-bg-secondary) !important;
+  border-radius: 8px !important;
+  transition: transform 0.2s ease;
+}
+
+.appportrait_Container_1vOgs:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(233, 69, 96, 0.3);
+}
+
+/* Library filters and search */
+.libraryhome_CollectionView_3-65c,
+.libraryhome_SearchAndSort_3u_ir {
+  background: var(--custom-bg-secondary) !important;
+  border-radius: 6px !important;
+}
+
+/* ===================================
+   BUTTONS & INTERACTIVE ELEMENTS
+   =================================== */
+
+/* Primary buttons */
+.DialogButton,
+.gpfocuswithin_WithinFocus_3Et7n,
+._DialogLayout.Panel,
+.quickaccessmenu_Tab_3XYZM {
+  background: var(--custom-accent) !important;
+  border-radius: 6px !important;
+  color: var(--custom-text) !important;
+  transition: all 0.2s ease;
+}
+
+/* Button hover/focus states */
+.DialogButton:hover,
+.gpfocuswithin_WithinFocus_3Et7n:focus,
+.DialogButton.gpfocus,
+.quickaccessmenu_Tab_3XYZM:hover {
+  background: var(--custom-highlight) !important;
+  box-shadow: 0 0 10px rgba(233, 69, 96, 0.5);
+}
+
+/* Active/Selected buttons */
+.DialogButton.Active,
+.quickaccessmenu_Tab_3XYZM.Active {
+  background: var(--custom-highlight) !important;
+  border: 2px solid var(--custom-highlight);
+}
+
+/* ===================================
+   QUICK ACCESS MENU
+   =================================== */
+
+.quickaccessmenu_PanelSection_1-89q,
+.quickaccessmenu_Menu_5VJk7,
+.quickaccessmenu_Title_3w_kg {
+  background: var(--custom-bg-secondary) !important;
+}
+
+.quickaccessmenu_PanelSectionTitle_2iFf9 {
+  color: var(--custom-highlight) !important;
+  font-weight: 600;
+}
+
+/* ===================================
+   NAVIGATION & HEADER
+   =================================== */
+
+.mainmenu_MainMenu_3KYj8,
+.mainmenu_MainMenuContainer_3dYvw,
+.header_Header_3nLGI {
+  background: var(--custom-bg-primary) !important;
+  border-bottom: 2px solid var(--custom-accent);
+}
+
+/* Navigation tabs */
+.mainmenu_MenuItem_1zxZ9,
+.mainmenu_MenuTab_3u_4X {
+  background: var(--custom-bg-secondary) !important;
+  border-radius: 4px !important;
+  margin: 2px;
+  transition: background 0.2s ease;
+}
+
+.mainmenu_MenuItem_1zxZ9:hover,
+.mainmenu_MenuTab_3u_4X.Active {
+  background: var(--custom-highlight) !important;
+}
+
+/* ===================================
+   GAME DETAILS PAGE
+   =================================== */
+
+.appdetailssections_Container_3mKCI,
+.appdetailssections_Background_3kVsA {
+  background: var(--custom-bg-primary) !important;
+}
+
+.appdetails_Header_3FnWl {
+  background: linear-gradient(to bottom, var(--custom-bg-secondary), var(--custom-bg-primary)) !important;
+  border-radius: 8px;
+}
+
+/* ===================================
+   MODALS & DIALOGS
+   =================================== */
+
+.gamepaddialog_GamepadDialogContent_1s-ju,
+.gamepaddialog_GamepadDialog_1kqoW {
+  background: var(--custom-bg-secondary) !important;
+  border: 2px solid var(--custom-accent);
+  border-radius: 10px !important;
+}
+
+.gamepaddialog_GamepadDialogHeader_3Z3bu {
+  background: var(--custom-accent) !important;
+  color: var(--custom-text) !important;
+}
+
+/* ===================================
+   KEYBOARD
+   =================================== */
+
+.virtualkeyboard_KeyboardWrapper_2mhwE {
+  background: var(--custom-bg-secondary) !important;
+}
+
+.virtualkeyboard_Key_3xjJo {
+  background: var(--custom-accent) !important;
+  border-radius: 4px !important;
+}
+
+.virtualkeyboard_Key_3xjJo:hover,
+.virtualkeyboard_Key_3xjJo:focus {
+  background: var(--custom-highlight) !important;
+}
+
+/* ===================================
+   SCROLLBARS
+   =================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--custom-bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--custom-accent);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--custom-highlight);
+}
+
+/* ===================================
+   TEXT & TYPOGRAPHY
+   =================================== */
+
+h1, h2, h3, h4, h5, h6,
+.appdetails_Title_2SrHp {
+  color: var(--custom-text) !important;
+}
+
+p, span, div {
+  color: var(--custom-text-secondary) !important;
+}
+
+/* ===================================
+   SLIDERS & TOGGLES
+   =================================== */
+
+.gamepaddialog_Toggle_3Ho6x {
+  background: var(--custom-accent) !important;
+}
+
+.gamepaddialog_Toggle_3Ho6x.On {
+  background: var(--custom-highlight) !important;
+}
+
+.gamepaddialog_Slider_20xL8 {
+  background: var(--custom-accent) !important;
+}
+
+/* ===================================
+   FRIENDS LIST & CHAT
+   =================================== */
+
+.friendslist_Container_2vW2g,
+.chat_ChatWindow_2WXV8 {
+  background: var(--custom-bg-secondary) !important;
+  border-radius: 8px;
+}
+
+.friendslist_Friend_3H-pG:hover {
+  background: var(--custom-accent) !important;
+}
+
+/* ===================================
+   NOTIFICATIONS
+   =================================== */
+
+.notification_Container_3G9gG {
+  background: var(--custom-bg-secondary) !important;
+  border-left: 4px solid var(--custom-highlight);
+  border-radius: 6px;
+}
+
+/* ===================================
+   DOWNLOADS & UPDATES
+   =================================== */
+
+.downloads_DownloadItem_2xFNL {
+  background: var(--custom-bg-secondary) !important;
+  border-radius: 6px;
+  margin: 4px 0;
+}
+
+.downloads_ProgressBar_3GC7Z {
+  background: var(--custom-accent) !important;
+}
+
+.downloads_ProgressBar_3GC7Z::-webkit-progress-value {
+  background: var(--custom-highlight) !important;
+}
