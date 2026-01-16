@@ -1,0 +1,16 @@
+{
+  "name": "Midnight Crimson",
+  "author": "Your Name",
+  "target": "System-Wide",
+  "version": "v1.0",
+  "description": "A dark theme with midnight blue backgrounds and crimson accents for Steam Deck",
+  "manifest_version": 1,
+  "inject": {
+    "shared.css": [
+      "SP",
+      "QuickAccess",
+      "MainMenu",
+      "Library"
+    ]
+  }
+}
